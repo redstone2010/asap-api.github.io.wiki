@@ -1,0 +1,1 @@
+Import JS: `!JSHINT_IGNORE!:start <cdata>import(asap/#git-source?API/asap/manipulate-api%$github/#apis);</cdata>; !JSHINT_IGNORE!:end; acronym(01#HEX)` 
