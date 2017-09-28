@@ -1,0 +1,2 @@
+##  aQJS:
+`var compiler = $INJ()` 
